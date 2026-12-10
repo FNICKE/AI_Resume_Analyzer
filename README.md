@@ -1,5 +1,7 @@
 # AI-Powered Resume Analyzer
 
+Built by [Sachin Rathod](https://sachin.page/) — Full Stack Developer & Software Engineer
+
 An advanced **AI-Powered Resume Analyzer and ATS (Applicant Tracking System) Optimizer** built using **Java Spring Boot**, **React**, and **PostgreSQL**. 
 
 This application parses resumes (PDF, DOCX, and TXT), checks their content against target job descriptions, computes a weighted ATS match score, identifies missing critical keywords, and provides actionable, structured recommendations to improve placement success.
